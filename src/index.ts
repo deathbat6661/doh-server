@@ -1,6 +1,6 @@
 import { BLOCKLIST } from './constants';
 
-const UPSTREAM_DOH = 'https://dns11.quad9.net/dns-query';
+const UPSTREAM_DOH = 'https://security.cloudflare-dns.com/dns-query';
 
 // --- LOGIC ---
 
